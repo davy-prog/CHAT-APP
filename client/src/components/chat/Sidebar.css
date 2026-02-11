@@ -1,0 +1,138 @@
+.sidebar {
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    background: var(--bg-secondary);
+    border-right: 1px solid var(--border-color);
+}
+
+/* Header */
+.sidebar-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: var(--spacing-lg);
+    border-bottom: 1px solid var(--border-color);
+}
+
+.sidebar-user {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-md);
+    flex: 1;
+}
+
+.sidebar-user-info h3 {
+    font-size: 1rem;
+    font-weight: 600;
+    color: var(--text-primary);
+    margin: 0;
+}
+
+.sidebar-user-info p {
+    font-size: 0.75rem;
+    color: var(--success);
+    margin: 0;
+}
+
+.sidebar-actions {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-sm);
+}
+
+/* Search */
+.sidebar-search {
+    padding: var(--spacing-md);
+    border-bottom: 1px solid var(--border-color);
+}
+
+/* Users List */
+.sidebar-users {
+    flex: 1;
+    overflow-y: auto;
+    padding: var(--spacing-md) 0;
+}
+
+.sidebar-section-title {
+    padding: var(--spacing-sm) var(--spacing-lg);
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: var(--text-tertiary);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.sidebar-user-list {
+    display: flex;
+    flex-direction: column;
+}
+
+.sidebar-user-item {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-md);
+    padding: var(--spacing-md) var(--spacing-lg);
+    cursor: pointer;
+    transition: all var(--transition-base);
+    border-left: 3px solid transparent;
+}
+
+.sidebar-user-item:hover {
+    background: var(--bg-hover);
+}
+
+.sidebar-user-item-active {
+    background: var(--bg-hover);
+    border-left-color: var(--primary);
+}
+
+.sidebar-user-item-info {
+    flex: 1;
+    min-width: 0;
+}
+
+.sidebar-user-item-info h4 {
+    font-size: 0.9375rem;
+    font-weight: 600;
+    color: var(--text-primary);
+    margin: 0;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.sidebar-user-status {
+    font-size: 0.75rem;
+    margin: 0;
+}
+
+.status-online {
+    color: var(--success);
+    font-weight: 500;
+}
+
+.status-offline {
+    color: var(--text-tertiary);
+}
+
+.sidebar-empty {
+    padding: var(--spacing-2xl);
+    text-align: center;
+    color: var(--text-tertiary);
+}
+
+/* Responsive */
+@media (max-width: 767px) {
+    .sidebar {
+        border-right: none;
+    }
+
+    .sidebar-header {
+        padding: var(--spacing-md);
+    }
+
+    .sidebar-user-info h3 {
+        font-size: 0.875rem;
+    }
+}
